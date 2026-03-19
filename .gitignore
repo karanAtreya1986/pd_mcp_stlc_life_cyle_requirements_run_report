@@ -1,0 +1,23 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Test results and reports
+test-results/
+playwright-report/
+blob-report/
+reports/
+reports/failures/
+reports/html-report/
+
+# Jira specific local artifacts
+jira_bug_details.json
+jira_bug_link.txt
+JIRA_BUG_REPORT.md
+.env
+
+# MCP config (contains secrets)
+mcp_config/
